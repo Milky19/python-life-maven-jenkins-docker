@@ -63,7 +63,7 @@
 </head>
 <body>
   <marquee behavior="scroll" direction="left" style="background-color: #e74c3c; color: white; padding: 10px;">
-    Learn Here and Lead any where DevOps - Welcome to PYTHONLIFE-DEVOPS - Your gateway to Python and DevOps expertise!
+    WELCOME TO PYTHONLIFE DEVSECOPS!
   </marquee>
   <h1>Welcome to <span style="color: #ff5733;">PYTHONLIFE-DEVOPS</span></h1>
   <a href="#" onclick="toggleCourseDetails()">Click Here To Display Pythonlife Training Schedules</a>
